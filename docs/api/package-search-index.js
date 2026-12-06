@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"university"},{"l":"university.data"},{"l":"university.model"},{"l":"university.ui"}];updateSearchResults();
