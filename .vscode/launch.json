@@ -6,7 +6,6 @@
             "name": "Run University System",
             "request": "launch",
             "mainClass": "university.UniversityLegacySystem",
-            "projectName": "UniversitySystem",
             "console": "integratedTerminal"
         }
     ]
