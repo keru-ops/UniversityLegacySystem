@@ -33,7 +33,6 @@ UniversitySystem/
 │   │   └── MemberRegistry.java       In-memory list of all records
 │   └── ui/
 │       └── ConsoleMenu.java          Text menu, input parsing and validation
-├── docs/api/                         Generated Javadoc (open index.html)
 ├── .vscode/                          VS Code settings and run configuration
 ├── bin/                              Compiled classes (generated, not committed)
 └── README.md
